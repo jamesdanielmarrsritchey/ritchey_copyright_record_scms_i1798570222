@@ -1,0 +1,1 @@
+# ritchey_copyright_record_scms_i1798570222
