@@ -1,0 +1,14 @@
+# How To Use
+
+STEPS:
+- Download the source code.
+- Extract the source code.
+- Hash the file of the creative work you're creating a record for.
+- Edit the Content Files, and Configuration Files in "/Source". They are wrapped in Javascript, but only the variable string needs editing.
+- Deploy the contents of "/Source" to your server, in a subdirectory of your website.
+
+## Notes
+
+- This project is not a complete website. It is a tool meant to be deployed to a subfolder of your website. It hosts a single record, so multiple copies need to be used for multiple records. Each in their own subfolder.
+- Technically multiple records can be hosted in a single instance but they'll all be on one page. This is NOT recommended.
+- It's recommended to hash the creative work with at least two modern hashing algorithms, because this proves you had access to the file. A single checksum does not, because the string could be generated through other means.

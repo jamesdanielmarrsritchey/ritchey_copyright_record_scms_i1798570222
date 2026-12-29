@@ -1,0 +1,4 @@
+# Notes
+
+- SHA3-512, and SHA-512 are strong modern hashing algorithms worth considering for use in records.
+- MD5 is no longer considered secure but is strong enough to be worth considering for use in record naming.

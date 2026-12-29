@@ -1,0 +1,3 @@
+# Description
+
+Ritchey Copyright Record SCMS is a static CMS for storing a copyright record. The service just needs to edit the Content Files, and Configuration Files, which are in Javascript wrappers.

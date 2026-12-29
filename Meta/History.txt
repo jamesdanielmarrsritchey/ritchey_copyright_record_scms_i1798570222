@@ -1,0 +1,7 @@
+# History
+
+- Project started December 26, 2026.
+- Version 0.5 completed December 27, 2026.
+
+HIGHLIGHTED CHANGES:
+- 
